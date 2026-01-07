@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.username {
+  color: blue;
+  font-size: medium;
+}
+#password {
+  color: rgb(128, 32, 0);
+  font-size: medium;
+}
+.hello {
+  align-items: center;
+  text-align: center;
+  background-color: blue;
+}
+.hello h1 {
+  color: rgb(14, 189, 228);
+}
+h1 {
+  color: indigo;
+}
+
+.box-model {
+  background-color: blue;
+  width: 250px;
+  height: 250px;
+  position: sticky;
+  top: 80px;
+}
+
+.content {
+  color: aliceblue;
+}

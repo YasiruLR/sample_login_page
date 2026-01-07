@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #333;
+        padding: 10px 20px;
+        color: white;
+      }
+
+      .navbar .logo img {
+        width: 60px;
+        height: 60px;
+      }
+
+      .navbar ul {
+        display: flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .navbar ul li {
+        margin-left: 10px;
+      }
+
+      .navbar ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+      }
+
+      .navbar ul li a:hover {
+        color: rgb(0, 255, 64);
+        font-size: 20px;
+      }
+
+      @media (max-width: 576px ) {
+        .navbar {
+          background-color: #4e4343;
+        }
+         .navbar ul li a {
+        color: rgb(248, 249, 249);
+        font-size: 10px;
+      }
+      }
+      
+      @media (min-width: 600px) and (max-width: 1024px) {
+  body {
+    background-color: lightcoral;
+  }
+}
+ 
+    </style>
+    
+
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="/assets/logo2.png" />
+        
+
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <form>
+   <i class="fa-solid fa-circle-user"></i> <input type="text" placeholder="Enter Username" />
+      <button type="submit">Login</button>
+
+
+
+      <script src="https://kit.fontawesome.com/55f03f3f85.js" crossorigin="anonymous"></script>
+  </body>
+</html>
